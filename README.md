@@ -1,60 +1,34 @@
-<!-- Profile README – last updated 2025‑07‑17 -->
-<h1 align="center">Hi there 👋, I'm Alain Piloto</h1>
+# Hi, I'm Alain Piloto
 
-<p align="center">
-  Self‑taught Software Engineer • <strong>Squad Lead</strong> & Technical Lead&nbsp;@ Jelou AI • Founder of <a href="https://flowinggo.com/home">FlowingGo</a><br>
-  Building AI‑powered products, elegant UIs, and end‑to‑end automations
-</p>
+**Tech Lead @ Jelou AI · Founder of [FlowingGo](https://flowinggo.com/home) · Indie macOS & AI Builder**
 
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=alainpiloto.alainpiloto" alt="visitor badge">
-  <a href="https://twitter.com/pilotoalain"><img alt="Twitter Follow"
-    src="https://img.shields.io/twitter/follow/pilotoalain?style=social"></a>
-  <a href="https://linkedin.com/in/alain-piloto-moreno-982a0b45"><img alt="LinkedIn"
-    src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-</p>
+Building native macOS tools, AI developer workflows, and production SaaS products.
 
 ---
 
-### 🚀 What I’m working on
+### Shipped Projects
 
-- **FlowingGo** – SaaS turning Google Calendar events into WhatsApp reminders for medical & dental clinics  
-- **Leading a cross‑functional squad** at Jelou AI: delivering a conversational AI platform (Node.js + TypeScript, AWS, Clean Architecture)  
-- **Home‑lab & IoT**: voice assistant on ESP32 ↔ FastAPI server with Whisper & GPT  
+- **[Nitidel](https://github.com/alainpiloto/nitidel)** — Native Swift/AppKit macOS menu bar screenshot app with scrolling capture, local Apple Vision OCR, automatic sensitive-data redaction (`⌘R`), and notarized `.dmg` releases (Apache 2.0, zero third-party dependencies).
+- **[codex-router](https://github.com/alainpiloto/codex-router)** — External multi-model LLM router for Codex with guided OAuth/API configuration, safe migration, and rollback.
+- **[FlowingGo](https://flowinggo.com/home)** — SaaS turning Google Calendar events into automated WhatsApp reminders for medical & dental clinics.
+- **[Markdown Lite Studio](https://github.com/alainpiloto/markdown-lite-studio-releases)** & **[n3d](https://github.com/alainpiloto/n3d-releases)** — Lightweight native macOS apps and hardware utilities distributed as signed binaries.
 
-### 🛠 Tech Toolbox
+### Day Job & Hardware
 
-| ⚙️ Area | ✨ Stack & Tools |
+- **Jelou AI:** Leading a cross-functional squad delivering a conversational AI platform (Node.js, TypeScript, AWS, Clean Architecture).
+- **Home-lab & IoT:** Voice assistant bridging ESP32 hardware with a FastAPI backend, Whisper, and LLM APIs.
+
+### Core Stack
+
+| Area | Technologies |
 | :--- | :--- |
-| **Languages** | JavaScript / TypeScript · Python · SQL |
-| **Frameworks** | Next.js · React · Tailwind · NestJS · FastAPI |
-| **Data** | MySQL · PostgreSQL · Prisma · Redis |
-| **Cloud & DevOps** | Docker · Railway · AWS (Lambda, S3, API GW) · GitHub Actions |
-| **AI & Automation** | OpenAI APIs · LangChain · CrewAI · n8n · MCP |
-| **Misc.** | Strapi · Pusher · React‑Flow |
+| **macOS & Native** | Swift · AppKit · ScreenCaptureKit · Apple Vision |
+| **AI & Agents** | LLM APIs · MCP · LangChain · CrewAI · n8n |
+| **Backend & Web** | TypeScript · Node.js · NestJS · Next.js · React · Python · FastAPI |
+| **Data & Infra** | PostgreSQL · MySQL · Redis · Docker · AWS · GitHub Actions |
 
-### 🌱 Currently leveling up
+### Connect
 
-- IBM **AI Engineer Professional Certificate** (Coursera)  
-- Advanced backend patterns (DDD, Hexagonal, Event‑Driven)  
-- Vector databases & cost‑efficient AI agents  
-- Electronics fundamentals & PCB design  
-
-### 📊 GitHub stats (Public repos)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alainpiloto&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alainpiloto&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
-</p>
-
-### 🗣 Let’s connect
-
-- 📨 **Email:** alainpiloto@gmail.com  
-- 🐦 **Twitter:** [@pilotoalain](https://twitter.com/pilotoalain)  
-- 💼 **LinkedIn:** [linkedin.com/in/alainpiloto](https://linkedin.com/in/alain-piloto-moreno-982a0b45)  
-- 🌐 **Portfolio & Blog:** [alainpiloto.github.io](https://alainpiloto.github.io/)
-
----
-
-> *“Code is the canvas; automation is the brush—together they paint scalable solutions.”*  
-> — Alain Piloto
+- **X:** [@pilotoalain](https://x.com/pilotoalain)
+- **LinkedIn:** [linkedin.com/in/alain-piloto-moreno-982a0b45](https://linkedin.com/in/alain-piloto-moreno-982a0b45)
+- **Email:** alainpiloto@gmail.com
